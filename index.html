@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101820">
+<title>Wheelie & Ride Telemetry</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="logo">↟</span><div><h1>Wheelie & Ride Telemetry</h1><small>OFFLINE RIDE COMPANION</small></div></div><div class="pill" id="sensorStatus">SENSORS OFF</div></header>
+<nav class="tabs"><button class="tab active" data-tab="ride">Ride</button><button class="tab" data-tab="history">History</button><button class="tab" data-tab="settings">Settings</button></nav>
+<main>
+<section id="ride" class="page active">
+<div class="grid main-grid">
+<div class="card angle-card"><div class="label">PITCH ANGLE</div><div class="gauge"><canvas id="gauge" width="320" height="200"></canvas><div class="angle"><span id="angle">0.0</span><small>°</small></div></div><div class="sub">Calibrated mount angle · live tilt</div><button class="secondary full" id="calibrate">◎ Calibrate Zero (Level)</button></div>
+<div class="card speed-card"><div class="label">LIVE SPEED</div><div class="main-speed-gauge"><canvas id="mainSpeedGauge" width="340" height="340"></canvas><div class="main-speed-number"><span id="mainSpeedValue">0</span><small id="mainSpeedUnit">MPH</small></div></div><div class="sub top-speed-line">TOP SPEED <b id="topSpeed">0.0</b> <span id="topUnit">MPH</span></div><div class="speed-hidden"><span id="speed">0.0</span><span id="speedUnit">MPH</span></div></div>
+<div class="card timer-card"><div class="label">RIDE TIMER</div><div id="timer" class="timer">00:00:00</div><div class="distance-row"><span class="distance-symbol">⌖</span><div><small>DISTANCE</small><div><b id="distance">0.00</b> <span id="distUnit">mi</span></div></div></div></div>
+<div class="card stats-card"><div class="label">RIDE STATS</div><div class="statline"><span>Average speed</span><b><span id="avgSpeed">0.0</span> <small id="avgUnit">MPH</small></b></div><div class="statline"><span>Wheelies</span><b id="wheelieCount">0</b></div><div class="statline"><span>Longest wheelie</span><b id="longest">0.0s</b></div></div>
+</div>
+<div class="card wheelie-card"><div class="label">WHEELIE DETECTION</div><div class="wheelie-state"><div class="state-dot" id="wheelieDot"></div><div><strong id="wheelieState">READY</strong><small id="wheelieHint">Raise angle above threshold to begin</small></div><div class="live-duration" id="wheelieLive">0.0s</div></div></div>
+<button id="rideButton" class="primary">▶ START RIDE</button><p class="safety">Mount securely and stop before interacting. Sensors may be inaccurate; ride safely and obey local laws.</p>
+</section>
+<section id="history" class="page">
+<div class="card pb-card"><div class="label">ALL-TIME PERSONAL BESTS</div><div class="pb-grid"><div><small>Longest wheelie</small><b id="pbLongest">—</b></div><div><small>Highest angle</small><b id="pbAngle">—</b></div><div><small>Top speed</small><b id="pbSpeed">—</b></div><div><small>Longest ride</small><b id="pbRide">—</b></div></div></div>
+<div class="history-head"><h2>Ride History</h2><button class="secondary" id="export">⇩ Export JSON</button></div>
+<div id="historyList" class="history-list"></div><button id="clearHistory" class="danger">Clear All Ride Data</button>
+</section>
+<section id="settings" class="page">
+<div class="card settings-card"><h2>Tracking Settings</h2>
+<label>Wheelie start threshold <div class="inputrow"><input id="threshold" type="number" min="5" max="45" step="1" value="15"><span>degrees</span></div></label>
+<label>Wheelie landing threshold <div class="inputrow"><input id="landing" type="number" min="0" max="25" step="1" value="10"><span>degrees</span></div></label>
+<label>Units <div class="inputrow"><select id="units"><option value="imperial">MPH / miles</option><option value="metric">KM/H / km</option></select></div></label>
+<label>Start hold duration <div class="inputrow"><input id="hold" type="number" min="0.2" max="3" step="0.1" value="0.5"><span>seconds</span></div></label>
+<button class="primary" id="saveSettings">Save Settings</button></div>
+<div class="card"><h2>Permissions & Offline</h2><p class="sub">Motion and GPS permissions are requested when you start a ride. This app stores data on this device only.</p><div class="statline"><span>Offline cache</span><b id="offlineStatus">Checking…</b></div></div>
+</section>
+</main>
+
+<div id="speedMode" class="speed-mode" aria-hidden="true">
+  <div class="speedmode-top"><div class="speedmode-brand">↟ <span>WHEELIE &amp; RIDE</span></div><button id="exitSpeedMode" class="speedmode-exit" aria-label="Exit riding view">×</button></div>
+  <div class="speedometer-wrap"><canvas id="speedGauge" width="360" height="360"></canvas><div class="speed-number"><span id="bigSpeed">0</span><small id="bigSpeedUnit">MPH</small></div></div>
+  <div class="speedmode-mini">
+    <div class="mini-stat"><span class="mini-icon">↗</span><div><small>WHEELIE ANGLE</small><strong><span id="miniAngle">0.0</span>°</strong></div></div>
+    <div class="mini-stat"><span class="mini-icon">⌖</span><div><small>DISTANCE</small><strong><span id="miniDistance">0.00</span> <span id="miniDistUnit">mi</span></strong></div></div>
+  </div>
+  <div class="speedmode-footer"><span class="ride-live-dot"></span><span>RIDE LIVE</span><span id="miniTimer">00:00:00</span><button id="modeStopRide">STOP RIDE</button></div>
+</div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

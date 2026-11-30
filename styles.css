@@ -1,0 +1,77 @@
+*{box-sizing:border-box} :root{--bg:#0b1117;--panel:#151f29;--panel2:#1b2934;--text:#edf5fb;--muted:#92a5b5;--accent:#48e0b0;--warn:#ffc857;--line:#2b3946}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:calc(22px + env(safe-area-inset-bottom));}header{padding:18px 16px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;gap:11px;align-items:center}.logo{font-size:27px;color:var(--accent);background:#1c3434;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;font-weight:900}h1{font-size:17px;margin:0;letter-spacing:.2px}header small{font-size:9px;color:var(--muted);letter-spacing:1.7px}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 9px;font-size:9px;color:var(--muted);font-weight:800;white-space:nowrap}.pill.on{color:var(--accent);border-color:#2b6251}.tabs{display:flex;margin:0 14px 14px;padding:4px;background:#111b23;border-radius:13px}.tab{flex:1;border:0;color:var(--muted);background:transparent;padding:11px;border-radius:10px;font-weight:700}.tab.active{background:var(--panel2);color:var(--text)}main{padding:0 14px}.page{display:none}.page.active{display:block}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:15px;margin-bottom:11px}.angle-card{grid-column:span 2;padding-bottom:13px}.label{font-size:10px;letter-spacing:1.6px;color:var(--muted);font-weight:800}.gauge{position:relative;margin:0 auto;width:min(100%,320px);height:180px}.gauge canvas{width:100%;height:100%}.angle{position:absolute;bottom:17px;left:0;right:0;text-align:center;font-size:51px;line-height:1;font-weight:800;letter-spacing:-2px}.angle small{font-size:20px;color:var(--accent);letter-spacing:0}.sub{color:var(--muted);font-size:11px;text-align:center;margin:7px 0 13px}.speed-card,.timer-card,.stats-card{min-height:140px}.speed{font-size:39px;font-weight:850;margin:12px 0 4px;letter-spacing:-1.5px}.speed small{font-size:12px;color:var(--accent);letter-spacing:0}.timer{font-size:27px;font-weight:800;margin:16px 0 10px;font-variant-numeric:tabular-nums}.stats-card .label{margin-bottom:12px}.statline{display:flex;justify-content:space-between;align-items:center;margin:9px 0;font-size:12px;color:var(--muted)}.statline b{color:var(--text)}.statline small{font-size:9px;color:var(--muted)}.wheelie-card{margin-top:1px}.wheelie-state{display:flex;align-items:center;gap:10px;margin-top:12px}.state-dot{width:12px;height:12px;background:#627381;border-radius:50%;box-shadow:0 0 0 4px #28333d}.state-dot.active{background:var(--warn);box-shadow:0 0 0 4px #55442b,0 0 14px #ffc857}.wheelie-state strong{font-size:13px}.wheelie-state small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.live-duration{margin-left:auto;font-size:23px;font-weight:800;color:var(--warn)}button{font:inherit;border:0;border-radius:13px;min-height:45px;font-weight:800;cursor:pointer}.primary{width:100%;background:var(--accent);color:#071711;font-size:14px;margin:2px 0 10px}.primary.stop{background:#ff5e64;color:#240b0c}.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line);font-size:12px;padding:0 12px}.full{width:100%}.safety{text-align:center;font-size:10px;color:#778894;margin:5px 7px 14px;line-height:1.5}.pb-card{border-color:#42574f;background:linear-gradient(135deg,#152820,#16222a)}.pb-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}.pb-grid small{display:block;color:var(--muted);font-size:10px}.pb-grid b{display:block;font-size:20px;margin-top:4px;color:var(--accent)}.history-head{display:flex;align-items:center;justify-content:space-between;margin:14px 2px 8px}h2{font-size:17px;margin:4px 0 12px}.history-head h2{margin:0}.history-list .ride-item{padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:15px;margin:9px 0}.ride-title{font-weight:800;font-size:13px;display:flex;justify-content:space-between}.ride-date{color:var(--muted);font-size:10px;margin-top:4px}.ride-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.ride-metrics div{background:#101920;border-radius:10px;padding:8px}.ride-metrics small{display:block;color:var(--muted);font-size:9px}.ride-metrics b{font-size:13px}.ride-wheelies{margin-top:10px;font-size:11px;color:var(--muted)}.empty{padding:28px 10px;text-align:center;color:var(--muted);font-size:12px}.danger{background:#332025;border:1px solid #58343b;color:#ffb4bb;width:100%;margin-top:9px}.settings-card label{display:block;margin:15px 0;font-size:12px;font-weight:700}.inputrow{display:flex;align-items:center;gap:10px;margin-top:8px}.inputrow input,.inputrow select{background:#101920;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;font-size:14px;width:100%;outline:none}.inputrow span{font-size:11px;color:var(--muted);white-space:nowrap}.settings-card .primary{margin-top:8px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#24343f;border:1px solid var(--line);padding:12px 17px;border-radius:13px;font-size:12px;z-index:10;display:none;max-width:90vw}.toast.show{display:block}@media(min-width:600px){main{max-width:700px;margin:auto}.grid{grid-template-columns:repeat(4,1fr)}.angle-card{grid-column:span 4}.speed-card,.timer-card{grid-column:span 2}.stats-card{grid-column:span 4}.gauge{height:200px}}
+
+/* Automatic high-visibility riding view */
+.speed-mode{display:none;position:fixed;inset:0;z-index:50;background:#050708;color:#f3f6f8;padding:calc(16px + env(safe-area-inset-top)) 18px calc(12px + env(safe-area-inset-bottom));flex-direction:column;justify-content:space-between;overflow:hidden}
+.speed-mode.active{display:flex}
+.speedmode-top{display:flex;justify-content:space-between;align-items:center}
+.speedmode-brand{font-weight:900;letter-spacing:2px;font-size:13px;color:#a9b3ba}.speedmode-brand span{margin-left:6px}
+.speedmode-exit{width:40px;height:40px;border-radius:50%;background:#151b20;border:1px solid #30363d;color:#aaa;font-size:25px}
+.speedometer-wrap{position:relative;width:min(92vw,460px);height:min(92vw,460px);max-height:48vh;aspect-ratio:1;margin:auto;display:grid;place-items:center}
+#speedGauge{position:absolute;width:100%;height:100%}
+.speed-number{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;line-height:1}
+.speed-number span{font-size:clamp(86px,24vw,150px);font-weight:900;letter-spacing:-8px}
+.speed-number small{font-size:clamp(18px,5vw,27px);letter-spacing:4px;color:#a5adb5;font-weight:700;margin-top:3px}
+.speedmode-mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 auto}
+.mini-stat{display:flex;align-items:center;gap:12px;border-top:1px solid #20252a;padding:14px 8px}
+.mini-icon{font-size:24px;color:#42e96d}.mini-stat small{display:block;color:#89939a;font-size:10px;letter-spacing:1.4px;font-weight:800}.mini-stat strong{display:block;font-size:clamp(24px,7vw,38px);margin-top:4px;letter-spacing:-1px}
+.speedmode-footer{display:flex;align-items:center;gap:9px;color:#a8b1b7;font-size:11px;font-weight:800;letter-spacing:1px;border-top:1px solid #20252a;padding-top:12px}
+.ride-live-dot{width:8px;height:8px;background:#42e96d;border-radius:50%;box-shadow:0 0 10px #42e96d}
+.speedmode-footer #miniTimer{font-variant-numeric:tabular-nums;margin-left:auto;font-size:14px;color:white;letter-spacing:0}
+.speedmode-footer button{background:#242a2e;border:1px solid #3c454c;color:#fff;padding:0 17px;min-height:42px;font-size:11px}
+body.speed-active{overflow:hidden}
+@media(min-height:800px){.speedometer-wrap{max-height:52vh}.speedmode-mini{margin-top:10px}}
+
+/* V3 visual refresh inspired by the full-screen ride instrument */
+:root{--bg:#050708;--panel:#0d1114;--panel2:#12181d;--text:#f4f6f7;--muted:#929ba2;--accent:#42e96d;--warn:#ffc857;--line:#242a2e}
+body{background:#050708;color:#f5f7f8;font-family:Inter,Roboto,system-ui,sans-serif}
+header{padding:17px 18px 14px;background:#050708}
+.logo{background:transparent;border:1px solid #283036;color:#42e96d;border-radius:50%;font-size:26px}
+h1{font-size:15px;letter-spacing:1.5px;font-weight:900;text-transform:uppercase}
+header small{letter-spacing:3px;font-size:9px;color:#7e888e}
+.pill{border-color:#273036;color:#8c989e}
+.tabs{background:#0a0e11;border:1px solid #1c2328}
+.tab.active{background:#192126;color:#f4f6f7}
+main{padding:0 12px}
+.card{background:#090d10;border:1px solid #1c2328;border-radius:18px}
+.main-grid{display:flex;flex-direction:column;gap:0}
+.speed-card{order:1;min-height:0;padding:8px 12px 12px;border:0;background:transparent;text-align:center}
+.speed-card .label{letter-spacing:2.5px;color:#7f8b91;text-align:center}
+.main-speed-gauge{position:relative;width:min(92vw,420px);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
+.main-speed-gauge canvas{position:absolute;width:100%;height:100%}
+.main-speed-number{position:relative;display:flex;flex-direction:column;align-items:center;line-height:.9}
+.main-speed-number span{font-size:clamp(94px,29vw,150px);font-weight:900;letter-spacing:-8px}
+.main-speed-number small{font-size:clamp(17px,5vw,25px);letter-spacing:4px;color:#91999f;font-weight:800;margin-top:15px}
+.top-speed-line{margin:0 0 4px;font-size:10px;letter-spacing:1.4px}
+.top-speed-line b{color:#eaf0f3;font-size:12px}
+.speed-hidden{display:none}
+.angle-card{order:2;margin:3px 0 0;padding:6px 8px 11px;border:0;border-top:1px solid #1c2328;border-radius:0;background:transparent}
+.angle-card .label{text-align:center;letter-spacing:2px}
+.angle-card .gauge{width:min(68vw,250px);height:125px;margin:0 auto}
+.angle-card .angle{font-size:clamp(38px,11vw,57px);bottom:8px}
+.angle-card .angle small{font-size:17px;color:#42e96d}
+.angle-card .sub{display:none}
+#calibrate{width:auto;min-height:38px;margin:5px auto 0;padding:0 17px;border-radius:30px;background:#12181d;border:1px solid #2a3339;color:#dbe3e7;font-size:11px}
+.timer-card{order:3;display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0;padding:13px 15px;border:0;border-top:1px solid #1c2328;border-radius:0;background:transparent}
+.timer-card .label{display:none}
+.timer{font-size:17px;margin:0;color:#9aa3a8;font-variant-numeric:tabular-nums}
+.distance-row{display:flex;align-items:center;gap:12px;border-left:1px solid #30373c;padding-left:13px}
+.distance-symbol{font-size:23px;color:#42e96d}
+.distance-row small{display:block;color:#8c969c;font-size:9px;letter-spacing:1.7px;font-weight:800}
+.distance-row b{font-size:27px;letter-spacing:-1px}.distance-row span{font-size:12px;color:#a4adb2}
+.stats-card{order:4;background:#0a0e11;padding:10px 15px;margin:0 0 9px;border-radius:14px}
+.stats-card .label{display:none}
+.stats-card .statline{margin:5px 0;font-size:11px}
+.wheelie-card{background:#0a0e11;border:1px solid #1d252a;border-radius:14px;padding:12px 14px}
+.wheelie-card .label{font-size:9px;letter-spacing:1.8px}
+.wheelie-state{margin-top:8px}
+.live-duration{font-size:20px}
+.primary{background:#42e96d;color:#06150b;border-radius:14px;box-shadow:0 0 18px rgba(66,233,109,.08)}
+.primary.stop{background:#e85d63;color:white}
+.secondary{background:#12181d;border:1px solid #2a3339;border-radius:12px}
+.safety{font-size:9px;color:#626d74}
+.pb-card{background:linear-gradient(150deg,#101b15,#0b1115);border:1px solid #26382d}
+.pb-grid b{color:#42e96d}
+.ride-item{background:#0d1114!important;border-color:#20272c!important}
+.ride-metrics div{background:#080c0f}
+.settings-card,.page#settings>.card{background:#0d1114}
+@media(min-width:600px){.main-grid{display:flex;max-width:540px;margin:auto}.speed-card{order:1}.angle-card{order:2}.timer-card{order:3}.stats-card{order:4}.main-speed-gauge{width:min(68vw,420px)}}
